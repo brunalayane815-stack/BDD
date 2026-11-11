@@ -1,4 +1,1 @@
-# banco-de-dados
-# bancoDD
-# bancoDD
-# bancoDD
+ # Tarefas de banco-de-dados
